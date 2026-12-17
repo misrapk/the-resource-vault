@@ -2,6 +2,9 @@
 
 [← Back to The Resource Vault](../README.md)
 
+[![Join on Telegram](https://img.shields.io/badge/Telegram-Join%20AI%20ML%20Toolkit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aimltoolkit)
+[![Follow on WhatsApp](https://img.shields.io/badge/WhatsApp-Follow%20the%20channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F)
+
 Free resources for data analysis, classic machine learning, visualization and forecasting.
 
 ## Learn the basics
@@ -35,3 +38,7 @@ Free resources for data analysis, classic machine learning, visualization and fo
 ## Monitor models
 
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): check data drift and model quality with ready-made reports.
+
+---
+
+📢 New resources land here first: join my [Telegram channel](https://t.me/aimltoolkit) and follow my [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
