@@ -4,6 +4,10 @@
 
 Quick one-page references to keep beside you while you learn or work.
 
+## Made by PK
+
+- [Prompt Engineering Cheat Sheet (PDF)](./Prompt-Engineering-Cheat-Sheet-by-Peeyush.pdf): 10 pages of common prompting patterns, each with a before-and-after example.
+
 ## Machine learning and deep learning
 
 - [Stanford CS229 ML cheatsheets](https://github.com/afshinea/stanford-cs-229-machine-learning): handy cheat sheets on supervised and unsupervised learning, and ML tips.
