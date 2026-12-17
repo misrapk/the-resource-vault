@@ -2,6 +2,9 @@
 
 [← Back to The Resource Vault](../README.md)
 
+[![Join on Telegram](https://img.shields.io/badge/Telegram-Join%20AI%20ML%20Toolkit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aimltoolkit)
+[![Follow on WhatsApp](https://img.shields.io/badge/WhatsApp-Follow%20the%20channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F)
+
 Free resources to prepare for interviews, polish your resume, build projects and find jobs.
 
 ## Interview prep
@@ -29,3 +32,7 @@ Free resources to prepare for interviews, polish your resume, build projects and
 - [Internshala](https://internshala.com/): internships and entry-level jobs, including work from home.
 - [Wellfound](https://wellfound.com/): startup jobs from around the world.
 - [Levels.fyi](https://www.levels.fyi/): compare salaries and compensation across companies.
+
+---
+
+📢 New resources land here first: join my [Telegram channel](https://t.me/aimltoolkit) and follow my [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
