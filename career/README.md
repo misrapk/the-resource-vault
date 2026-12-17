@@ -1,0 +1,31 @@
+# 💼 Career
+
+[← Back to The Resource Vault](../README.md)
+
+Free resources to prepare for interviews, polish your resume, build projects and find jobs.
+
+## Interview prep
+
+- [Tech Interview Handbook](https://www.techinterviewhandbook.org/): free guides for coding interviews, behavioral rounds and resumes.
+- [alirezadir/AIMLInterviews](https://github.com/alirezadir/AIMLInterviews): an ML and AI interview-prep guide covering fundamentals, coding and system design.
+- [youssefHosni/Data-Science-Interview-Questions-Answers](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers): a bank of data science interview questions with answers.
+- [andrewekhalel/MLQuestions](https://github.com/andrewekhalel/MLQuestions): a collection of ML and computer vision interview questions.
+- [chiphuyen/dmls-book](https://github.com/chiphuyen/dmls-book): notes for Chip Huyen's Designing Machine Learning Systems, useful for ML system design prep.
+- [InterviewBit](https://www.interviewbit.com/): structured practice for coding interviews.
+
+## Resumes and portfolios
+
+- [Tech Interview Handbook: Resume guide](https://www.techinterviewhandbook.org/resume/): practical tips for writing a strong tech resume.
+- [Reactive Resume](https://www.rxresu.me/): a free, open-source resume builder.
+- [karan/Projects](https://github.com/karan/Projects): a big list of project ideas to practice and show on your portfolio.
+
+## Learn to ship ML
+
+- [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML): a free course on building and shipping production ML, great for career growth.
+
+## Find jobs and internships
+
+- [Naukri.com](https://www.naukri.com/): a popular job portal in India.
+- [Internshala](https://internshala.com/): internships and entry-level jobs, including work from home.
+- [Wellfound](https://wellfound.com/): startup jobs from around the world.
+- [Levels.fyi](https://www.levels.fyi/): compare salaries and compensation across companies.
