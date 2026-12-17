@@ -4,6 +4,13 @@ Hi, I'm **Peeyush (PK)**! 👋 I teach Machine Learning, Data Science and GenAI 
 
 > Free, handpicked resources from Peeyush (PK), organized by topic. Learning, tools, career, content creation and more, shared with my followers.
 
+## 📢 Join the community
+
+[![Join on Telegram](https://img.shields.io/badge/Telegram-Join%20AI%20ML%20Toolkit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aimltoolkit)
+[![Follow on WhatsApp](https://img.shields.io/badge/WhatsApp-Follow%20the%20channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F)
+
+📢 New resources land here first: join my [Telegram channel](https://t.me/aimltoolkit) and follow my [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
+
 ## 🔗 Find me here
 
 [![YouTube](https://img.shields.io/badge/YouTube-Peeyush%20Misra-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@peeyushmisra)
@@ -55,5 +62,9 @@ Found a great free resource, or a broken link? Suggestions are welcome! Just ope
 ## 📄 License
 
 This repo is licensed under [CC BY 4.0](LICENSE) by Peeyush Kant Misra. You're free to share and adapt it, as long as you give credit.
+
+## 💬 Stay connected
+
+Get new resources first on my [Telegram channel](https://t.me/aimltoolkit) and [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
 
 Happy learning! 🚀
