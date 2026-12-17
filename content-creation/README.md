@@ -2,6 +2,9 @@
 
 [← Back to The Resource Vault](../README.md)
 
+[![Join on Telegram](https://img.shields.io/badge/Telegram-Join%20AI%20ML%20Toolkit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aimltoolkit)
+[![Follow on WhatsApp](https://img.shields.io/badge/WhatsApp-Follow%20the%20channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F)
+
 Free tools for making YouTube videos, Instagram posts, thumbnails and short-form content.
 
 ## Design
@@ -38,3 +41,7 @@ Free tools for making YouTube videos, Instagram posts, thumbnails and short-form
 ## Learn from YouTube
 
 - [YouTube Creators](https://www.youtube.com/creators/): official tips, tools and updates for YouTube creators.
+
+---
+
+📢 New resources land here first: join my [Telegram channel](https://t.me/aimltoolkit) and follow my [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
