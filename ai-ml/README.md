@@ -4,6 +4,10 @@
 
 Free resources for learning AI, machine learning, deep learning and GenAI, picked from the repos I share in my daily GitHub picks.
 
+## Made by PK
+
+- [The LLM Reading List (PDF)](./LLM-Reading-List-by-Peeyush.pdf): 20 free, clickable articles to understand large language models, in 8 pages.
+
 ## Start here
 
 - [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners): a free 12-week beginner AI curriculum with lessons and notebooks.
