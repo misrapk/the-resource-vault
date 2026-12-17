@@ -2,6 +2,9 @@
 
 [← Back to The Resource Vault](../README.md)
 
+[![Join on Telegram](https://img.shields.io/badge/Telegram-Join%20AI%20ML%20Toolkit-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aimltoolkit)
+[![Follow on WhatsApp](https://img.shields.io/badge/WhatsApp-Follow%20the%20channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F)
+
 Free courses, open books, lecture collections and certificate programs.
 
 ## AI, ML and data science courses
@@ -32,3 +35,7 @@ Free courses, open books, lecture collections and certificate programs.
 
 - [Google Career Certificates](https://grow.google/certificates/): Google's career certificate programs, including data analytics.
 - [Microsoft Learn](https://learn.microsoft.com/en-us/training/): free Microsoft training modules and learning paths.
+
+---
+
+📢 New resources land here first: join my [Telegram channel](https://t.me/aimltoolkit) and follow my [WhatsApp channel](https://whatsapp.com/channel/0029Va5DG6nIyPtRluUhY70F).
