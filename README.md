@@ -38,10 +38,11 @@ Hi, I'm **Peeyush (PK)**! 👋 I teach Machine Learning, Data Science and GenAI 
 | [content-creation/](content-creation/) | Design, video and audio editing, free stock media, and AI tools for creators |
 | [courses-and-books/](courses-and-books/) | Free courses, open books, lecture collections and certificate programs |
 | [cheatsheets/](cheatsheets/) | Quick one-page references for ML, Python, SQL, Git and more |
-| [Roadmaps-2027/](Roadmaps-2027/) | Step-by-step 2027 learning roadmaps made by PK, starting with AI & ML Engineering |
+| [Roadmaps-2027/](Roadmaps-2027/) | Step-by-step 2027 learning roadmaps made by PK (AI & ML Engineering, GenAI Engineer, and more) |
 
 ## ✨ New this week
 
+- 🆕 [GenAI Engineer Roadmap 2027](Roadmaps-2027/GenAI-Engineer-Roadmap-2027-by-Peeyush.pdf): my 24-week roadmap covering LLM internals, RAG, Agentic AI & MCP, evals, fine-tuning, and 5 capstone projects.
 - 🆕 [AI & ML Engineering Roadmap 2027](Roadmaps-2027/AI-ML-Engineering-Roadmap-2027-by-Peeyush.pdf): my 24-week roadmap from Python and ML to RAG, agents and deployment.
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents): 12 plain principles for building LLM agents that hold up in production.
 - [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering): week-by-week notebooks for learning LLM engineering.
