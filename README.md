@@ -32,9 +32,8 @@ Hi, I'm **Peeyush (PK)**! 👋 I teach Machine Learning, Data Science and GenAI 
 | --- | --- |
 | [ai-ml/](ai-ml/) | Machine learning, deep learning, LLMs, RAG, agents, speech and Indian-language AI |
 | [data-science/](data-science/) | Data analysis, classic ML, visualization, EDA tools and time series forecasting |
-| [data-analyst/](data-analyst/) | One-stop hub for aspiring Data Analysts: roadmap PDF, free resources, projects, Kaggle notebooks and PDF books |
 | [programming/](programming/) | Python, computer science basics, DSA, web development and Git |
-| [career/](career/) | Interview prep, resumes, project ideas and job boards |
+| [career/](career/) | Role-based one-stop hubs (starting with [Data Analyst](career/data-analyst/)), interview prep, resumes, project ideas and job boards |
 | [tools-and-productivity/](tools-and-productivity/) | Free coding, notebook, AI and everyday productivity tools |
 | [content-creation/](content-creation/) | Design, video and audio editing, free stock media, and AI tools for creators |
 | [courses-and-books/](courses-and-books/) | Free courses, open books, lecture collections and certificate programs |
@@ -43,7 +42,7 @@ Hi, I'm **Peeyush (PK)**! 👋 I teach Machine Learning, Data Science and GenAI 
 
 ## ✨ New this week
 
-- 🆕 [Data Analyst one-stop hub](data-analyst/) & [Data Analyst Roadmap 2027 (PDF)](data-analyst/Data-Analyst-Roadmap-2027-by-Peeyush.pdf): everything for aspiring Data Analysts in one folder, with my 20-week roadmap, free resources, portfolio projects, Kaggle notebooks and a PDF books folder.
+- 🆕 [Data Analyst one-stop hub](career/data-analyst/) & [Data Analyst Roadmap 2027 (PDF)](career/data-analyst/Data-Analyst-Roadmap-2027-by-Peeyush.pdf): everything for aspiring Data Analysts in one folder, with my 20-week roadmap, free resources, portfolio projects, Kaggle notebooks and a PDF books folder.
 - 🆕 [GenAI Engineer Roadmap 2027](Roadmaps-2027/GenAI-Engineer-Roadmap-2027-by-Peeyush.pdf): my 24-week roadmap covering LLM internals, RAG, Agentic AI & MCP, evals, fine-tuning, and 5 capstone projects.
 - 🆕 [AI & ML Engineering Roadmap 2027](Roadmaps-2027/AI-ML-Engineering-Roadmap-2027-by-Peeyush.pdf): my 24-week roadmap from Python and ML to RAG, agents and deployment.
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents): 12 plain principles for building LLM agents that hold up in production.
