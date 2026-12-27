@@ -7,6 +7,12 @@
 
 Free resources to prepare for interviews, polish your resume, build projects and find jobs.
 
+## 🎯 Role-Based One-Stop Hubs
+
+Complete role-specific folders with roadmaps, free resources, projects, Kaggle notebooks, and PDF books:
+
+- [📊 Data Analyst Hub](./data-analyst/): one-stop folder for aspiring Data Analysts, including the 2027 Roadmap PDF, 46 free resources, 8 portfolio projects, 12 Kaggle notebooks, and a `pdf-books/` folder.
+
 ## Interview prep
 
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/): free guides for coding interviews, behavioral rounds and resumes.
